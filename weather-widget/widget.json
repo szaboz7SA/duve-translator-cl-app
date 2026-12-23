@@ -1,0 +1,21 @@
+{"skill": "f20da9d1.39e7427e", "harness": "1.1", 
+  "name": "Időjárás üvegen",
+  "prompt": "Készíts egy iPhone widgetet (negyed oldal méretűt), amin látszik a jelenlegi hőmérséklet, a következő 3-6 óra időjárása és a következő 3 nap időjárása. A design legyen az Apple által jelenleg alkalmazott glass design, de a háttér feleljen meg a jelenlegi időjárásnak (napos, felhős, esős stb.).",
+  "look": {
+    "level": 3,
+    "style": "Glass over sky",
+    "idea": "How warm it is now and what comes next",
+    "hero": "The current temperature here",
+    "archetype": "number",
+    "palette": "sky gradient by weather and hour, clear glass panes, white ink, yellow sun",
+    "type": "default"
+  },
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {"kind": "clock", "origin": "inferred", "every": 60},
+    {"kind": "poll", "origin": "inferred", "minutes": 30}
+  ]
+}

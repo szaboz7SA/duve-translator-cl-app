@@ -1,0 +1,57 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "current temperature here, weather of the next 3 to 6 hours, weather of the next 3 days, background that matches the current weather",
+  "asked": "the glass design that Apple uses now; the background matches the current weather (sunny, cloudy, rainy and so on)",
+  "theme": true,
+  "ownLook": true,
+  "build": "weather",
+  "things": ["window pane", "sun disc", "cloud bank", "rain streaks", "thermometer", "horizon"],
+  "ideas": [
+    {
+      "name": "Glass over sky",
+      "body": "clear glass panels on a living sky with a sun, clouds, rain or snow",
+      "holds": "the sky shows the current weather, the big number the temperature, one pane the hours, one pane the 3 days",
+      "detail": "no landscape, no texture",
+      "own": true,
+      "ground": "#1F6FC4 #3E93DB #FFFFFF #FFD75E, dark twin #0B1B3A",
+      "type": "default",
+      "rows": "day name, symbol, low and high",
+      "fit": 5
+    },
+    {
+      "name": "Window panes",
+      "body": "a window with a cross bar, each pane a time",
+      "holds": "top left pane now, top right the hours, lower panes the days",
+      "detail": "no frame shading",
+      "own": true,
+      "ground": "#2B6CB0 #FFFFFF #BFD9F2, dark twin #10233F",
+      "type": "default",
+      "rows": "one pane for each day",
+      "fit": 3
+    },
+    {
+      "name": "Thermometer band",
+      "body": "a horizontal band from cold to warm with the hours as dots",
+      "holds": "the height of each dot is the temperature of the hour",
+      "detail": "no scale numbers",
+      "own": false,
+      "ground": "#0F4C5C #FFFFFF #F6AE2D, dark twin #08262E",
+      "type": "rounded",
+      "rows": "range bar for each day",
+      "fit": 3
+    },
+    {
+      "name": "White card",
+      "body": "white ground, ink and gray text, one blue for rain",
+      "holds": "big number for now, small columns for the hours, rows for the days",
+      "detail": "no picture",
+      "own": false,
+      "ground": "#FFFFFF #111418 #6B7280 #1D6FD8, dark twin #121419",
+      "type": "default",
+      "rows": "day name, symbol, low and high",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
